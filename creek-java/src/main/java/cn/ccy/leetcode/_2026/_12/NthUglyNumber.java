@@ -1,4 +1,4 @@
-package cn.ccy.leetcode._2026._11;
+package cn.ccy.leetcode._2026._12;
 
 /**
  * @author caochengyin
@@ -6,7 +6,7 @@ package cn.ccy.leetcode._2026._11;
  * @see <a href="https://leetcode.cn/problems/ugly-number-iii/?envType=daily-question&envId=2026-12-01">1201. 丑数 III</a>
  * @since 2026/12/1 01:11
  */
-public class nNthUglyNumber {
+public class NthUglyNumber {
     public static void main(String[] args) {
 
     }
